@@ -1,6 +1,6 @@
+#Sample State
 ```
-JS
-
+javascript
 {
   entities: {
     users: {
