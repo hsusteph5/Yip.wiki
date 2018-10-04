@@ -4,7 +4,7 @@
 ##  `users`
 
 | column name  | data type  | details  |
-|---|---|---|
+|---|:---:|---|
 | `id`  |  integer | not null, primary key  |
 | `username`  |  string | not null, indexed  |
 | `email`  | string  | not null, indexed, unique  |
@@ -19,7 +19,7 @@
 ## `businesses`
 
 | column name  | data type  | details  |
-|---|---|---|
+|---|:---:|---|
 | `id`  |  integer | not null, primary key  |
 | `name`  |  string | not null, indexed  |
 | `address`  | text  | not null, indexed, unique  |
@@ -37,7 +37,7 @@
 ## `reviews`
 
 | column name  | data type  | details  |
-|---|---|---|
+|---|:---:|---|
 | `id`  |  integer | not null, primary key  |
 | `rating`  |  integer | not null, indexed  |
 | `description`  | text  |   |
