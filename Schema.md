@@ -41,8 +41,8 @@
 | `author_id`  | integer  | not null, indexed, foreign key |
 | `business_id`  | integer  |  not null, indexed, foreign key |
 
-*`author_id` references `users`
-*`business_id` references `businesses`
-*index on `[:author_id, business_id], unique: true`
+* `author_id` references `users`
+* `business_id` references `businesses`
+* index on `[:author_id, business_id], unique: true`
 * index on `author_id`
 * index on `business_id`
