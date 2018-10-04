@@ -1,4 +1,4 @@
-##  `Users`
+##  `users`
 
 | column name  | data type  | details  |
 |---|---|---|
@@ -13,7 +13,7 @@
 * index on `username`, unique: true 
 * index on `session_token`, unique: true
 
-## `Businesses`
+## `businesses`
 
 | column name  | data type  | details  |
 |---|---|---|
@@ -31,7 +31,7 @@
 * index on `owner_id`
 
 
-## `Review / ratings`
+## `reviews`
 
 | column name  | data type  | details  |
 |---|---|---|
