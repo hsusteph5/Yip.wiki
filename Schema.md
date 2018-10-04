@@ -1,4 +1,4 @@
-`Users`
+##  `Users`
 
 | column name  | data type  | details  |
 |---|---|---|
@@ -13,7 +13,7 @@
 * index on `username`, unique: true 
 * index on `session_token`, unique: true
 
-`Businesses`
+## `Businesses`
 
 | column name  | data type  | details  |
 |---|---|---|
@@ -23,10 +23,23 @@
 | `phone`  | string  | not null, unique |
 | `url`  | string  |  not null, unique |
 | `hours`  | string  |  not null |
-| `price`  | number  |  not null |
+| `price`  | integer  |  not null |
 | `owner_id`  | integer  |  not null, indexed, unique |
 | `created_at`  |datetime   | not null  |
 | `updated_at`  |  datetime |  not null |
 
-* index on `owner_id`, unique: true 
+* index on `owner_id`
 
+
+## `Review / ratings`
+
+| column name  | data type  | details  |
+|---|---|---|
+| `id`  |  integer | not null, primary key  |
+| `rating`  |  integer | not null, indexed  |
+| `description`  | text  |   |
+| `author_id`  | integer  | not null, indexed |
+| `business_id`  | integer  |  not null, indexed |
+
+* index on `author_id`
+* index on `business_id`
