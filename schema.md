@@ -24,7 +24,7 @@
 | `name`  |  string | not null, indexed  |
 | `address`  | text  | not null, indexed, unique  |
 | `phone`  | string  | not null, unique |
-| `url`  | string  |  not null, unique |
+| `url`  | string  |  |
 | `price`  | integer  |  not null |
 | `owner_id`  | integer  |  not null, indexed, unique |
 | `created_at`  |datetime   | not null  |
