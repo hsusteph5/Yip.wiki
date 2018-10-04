@@ -69,3 +69,5 @@
 * `tag_id` references `tags`
 * `business_id` references `businesses`
 * index on `[:tag_id, business_id], unique: true`
+* index on `tag_id`
+* index on `business_id`
