@@ -81,17 +81,19 @@
         title: 'Cafe'
       }
     },
-  tagging: {
-    1: {
-      tag_id: 18,
-      business_id: 1
-    },
-    3: {
-      tag_id: 20,
-      business_id: 14
+    tagging: {
+      1: {
+        tag_id: 18,
+        business_id: 1
+      },
+      3: {
+        tag_id: 20,
+        business_id: 14
+      }
     }
   }
 }
+
 
 
 
