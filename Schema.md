@@ -1,6 +1,5 @@
-#Database Schema
+# Database Schema
 
-***
 
 ##  `users`
 
