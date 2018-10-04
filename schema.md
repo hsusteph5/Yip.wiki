@@ -49,3 +49,23 @@
 * index on `[:author_id, business_id], unique: true`
 * index on `author_id`
 * index on `business_id`
+
+
+## `tags`
+
+| column name  | data type  | details  |
+|---|:---:|---|
+| `id`  |  integer | not null, primary key  |
+| `title`  |  integer | not null, indexed  |
+
+
+## `tagging`
+
+| column name  | data type  | details  |
+|---|:---:|---|
+| `id`  |  integer | not null, primary key  |
+| `tag_id`  |  integer | not null, indexed  |
+| `business_id`  | text  |  not, null, indexed |
+* `tag_id` references `tags`
+* `business_id` references `businesses`
+* index on `[:tag_id, business_id], unique: true`
