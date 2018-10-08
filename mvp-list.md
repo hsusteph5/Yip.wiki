@@ -13,6 +13,6 @@ Yip, a Yelp clone, is an application that allows users to rate locations
 * Logged in user can write reviews
 * Users can update their reviews
 * Users can rate businesses with their review
-## 5. The search query (10/16/18, 2 days)
+## 5. The search query (10/16/18, 3 days)
 * Users can view businesses with the appropriate tags in the search query
 ## 6. Production README (10/19/18, 0.5 days)
