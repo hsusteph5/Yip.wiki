@@ -15,8 +15,7 @@
 * `GET /api/businesses/:id` - returns a single business
 
 ### `reviews`
-* `GET /api/businesses/:id/reviews` - returns all relevant reviews (filtered by business)
-* `GET /api/reviews/:id` - returns a single relevant review (for the main page)
+* `POST /api/businesses/:business_id/reviews` - creates reviews
 * `POST /api/reviews/:id` - creates a review
 * `PATCH /api/reviews/:id` - edit a review
 * `DELETE /api/reviews/:id` - remove a review
