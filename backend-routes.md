@@ -12,11 +12,10 @@
 
 ### `business`
 * `GET /api/businesses` - returns all relevant business (filtered by tags)
-* `GET /api/businesses/:id` - returns a single business
+* `GET /api/businesses/:id` - returns a single business with all associated reviews
 
 ### `reviews`
 * `POST /api/businesses/:business_id/reviews` - creates reviews
-* `POST /api/reviews/:id` - creates a review
 * `PATCH /api/reviews/:id` - edit a review
 * `DELETE /api/reviews/:id` - remove a review
 
