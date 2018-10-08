@@ -15,12 +15,10 @@
 * `GET /api/businesses/:id` - returns a single business with all associated reviews
 
 ### `reviews`
-* `POST /api/businesses/:business_id/reviews` - creates reviews
-* `PATCH /api/reviews/:id` - edit a review
+* `POST /api/businesses/:business_id/reviews` - creates reviews belonging to a certain business
+* `PATCH /api/reviews/:id` - users can edit their own review
 * `DELETE /api/reviews/:id` - remove a review
 
 ### `tags`
-* `POST /api/businesses/:business_id/:tags` - creates a tag
-* `DELETE /api/businesses/:business_id/:tags` - deletes a tag
-
-### `tagging`
+* `GET /api/tags/:id` fetches one tag with all associated businesses
+* `GET /api/businesses/:business_id/tags` fetches all the tags for a business
