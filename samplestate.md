@@ -91,7 +91,16 @@
         business_id: 14
       }
     }
-  }
+  },
+  ui: {
+    loading: true/false
+  },
+  errors: {
+    login: ["Incorrect username OR password combination"],
+    userForm: ["Username OR password cannot be blank"],
+    reviewForm: ["rating must be picked"]
+  },
+  session: { currentUserId: 1 }
 }
 
 
