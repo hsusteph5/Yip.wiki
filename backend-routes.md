@@ -20,5 +20,5 @@
 * `DELETE /api/reviews/:id` - remove a review
 
 ### `tags`
-* `GET /api/tags/:id` fetches one tag with all associated businesses
-* `GET /api/businesses/:business_id/tags` fetches all the tags for a business
+* `GET /api/tags/:id` return one tag with all associated businesses
+* `GET /api/businesses/:business_id/tags` return all the tags for a business
