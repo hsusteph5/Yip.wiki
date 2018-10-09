@@ -32,6 +32,7 @@
 | `updated_at`  |  datetime |  not null |
 
 * index on `owner_id`
+* index on `address`
 
 
 ## `reviews`
