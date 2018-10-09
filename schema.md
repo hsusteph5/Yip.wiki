@@ -31,8 +31,9 @@
 | `created_at`  |datetime   | not null  |
 | `updated_at`  |  datetime |  not null |
 
+* index on `name`, unique: true
+* index on `address`, unique: true
 * index on `owner_id`
-* index on `address`
 
 
 ## `reviews`
