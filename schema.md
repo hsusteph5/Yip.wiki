@@ -27,7 +27,6 @@
 | `phone`  | string  | not null, unique |
 | `url`  | string  |  |
 | `price`  | integer  |  not null |
-| `owner_id`  | integer  |  not null, indexed, unique |
 | `created_at`  |datetime   | not null  |
 | `updated_at`  |  datetime |  not null |
 
@@ -43,7 +42,6 @@
 | `id`  |  integer | not null, primary key  |
 | `rating`  |  integer | not null, indexed  |
 | `description`  | text  |   |
-| `price_of_business`  | integer  | not null, indexed |
 | `author_id`  | integer  | not null, indexed, foreign key |
 | `business_id`  | integer  |  not null, indexed, foreign key |
 
