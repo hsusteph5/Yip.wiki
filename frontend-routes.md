@@ -13,16 +13,21 @@ The following routes, defined in `App`, will render these components
     * SessionForm
 * `/signup`
     * SessionForm
-* `/businesses`
-    * `BusinessIndex`
-        *  `BusinessIndexItem`
 * `/businesses/:id`
     * `BusinessComponent` 
-    * `TagComponent`
+    * `TagAssociatedBusinessComponent`
     * `ReviewComponent` 
 * `/reviews/new`
     * ReviewForm
 * `/reviews/:reviewId/edit`
     * ReviewForm
+* `/api/tags/:id` 
+    * `TagComponent`
+    * `BusinessIndex`
+        *  `BusinessIndexItem`
+* `/api/tags/:businesses/:businessId
 
 
+* `/businesses/:businessId` - Business show page
+    * `BusinessIndex`
+        *  `BusinessIndexItem`
