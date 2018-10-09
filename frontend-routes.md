@@ -10,9 +10,9 @@ The following routes, defined in `App`, will render these components
 * / 
     * `Splash`
 * `/login`
-    * SessionForm
+    * `SessionForm`
 * `/signup`
-    * SessionForm
+    * `SessionForm`
 * `/businesses` renders all relevant businesses
     * `BusinessIndex` 
         *  `BusinessIndexItem`
