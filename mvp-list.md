@@ -9,11 +9,14 @@ Yip, a Yelp clone, is an application that allows users to rate locations
 ## 3. Business (10/12/18, 2 day)
 * Business will have pictures
 * Business will location information, phone number, price, and url
-## 4. Businesses have maps (10/14/18, 1 day) 
-* Business will have maps for their location
-## 5. Reviews (10/15/18, 2 day)
+## 4. Search (10/14/18, 2 days)
+* Businesses will have tags 
+* Users can search businesses filtered by tags and business name
+## 5. Reviews (10/16/18, 1 day)
 * Logged in user can write, update their reviews
 * Logged in user can rate a business with their review
-## 6. Search (10/17/18, 2 days)
-* Users can search businesses filtered by tags, location, and business name
+* Non-logged in users can see reviews
+## 7. Businesses have maps (10/18/18, 2 day) 
+* Business will have maps for their location
+* Users can search businesses filtered by location
 ## 7. Production README (10/19/18, 0.5 days)
