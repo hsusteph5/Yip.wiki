@@ -5,24 +5,15 @@
     users: {
       1: {
         id: 1,
-        username: "sherry",
-        email: "sherry@adelphia.com",
-        password_digest: notapassword,
-        session_token: 123456789
+        username: "sherry"
       },
       2: {
         id: 2,
         username: "mochi",
-        email: "mochi@gmail.com",
-        password_digest: notapassword,
-        session_token: 123456789
       },
       3: {
         id: 3,
         username: "pudding",
-        email: "pudding@gmail.com",
-        password_digest: notapassword,
-        session_token: 123456789
       }
     },
     businesses: {
@@ -33,7 +24,7 @@
         phone: "(415) 982-9738",
         url: "goldenboypizza.com",
         price: 4,
-        owner_id: 1
+        ownerId: 1
       },
       12: {
         id: 12,
@@ -42,7 +33,7 @@
         phone: "(415) 989-8898",
         url: "websitesamworestaurant.com",
         price: 9,
-        owner_id: 2
+        ownerId: 2
       }
       14: {
         id: 14,
@@ -51,7 +42,7 @@
         phone: "(415) 576-1966",
         url: "",
         price: 8,
-        owner_id: 3
+        ownerId: 3
       }
     },
     reviews: {
@@ -59,16 +50,16 @@
         id: 2,
         rating: 4,
         description: "I would eat here again, totally recommend it!",
-        author_id: 1,
-        business_id: 1
+        authorId: 1,
+        businessId: 1
 
       },
       10: {
         id: 10,
         rating: 5,
         description: "Best pizza in town.",
-        author_id: 3,
-        business_id: 12
+        authorId: 3,
+        businessId: 12
       }
     },
     tags: {
