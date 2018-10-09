@@ -40,6 +40,7 @@
 | `id`  |  integer | not null, primary key  |
 | `rating`  |  integer | not null, indexed  |
 | `description`  | text  |   |
+| `price_of_business`  | integer  | not null, indexed |
 | `author_id`  | integer  | not null, indexed, foreign key |
 | `business_id`  | integer  |  not null, indexed, foreign key |
 
@@ -48,6 +49,7 @@
 * index on `[:author_id, business_id], unique: true`
 * index on `author_id`
 * index on `business_id`
+* index on `price_of_business`
 
 
 ## `tags`
