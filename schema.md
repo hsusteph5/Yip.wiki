@@ -53,7 +53,7 @@
 * index on `price_of_business`
 
 
-## `tags`
+## `categories`
 
 | column name  | data type  | details  |
 |---|:---:|---|
@@ -61,15 +61,15 @@
 | `title`  |  integer | not null, indexed  |
 
 
-## `tagging`
+## `categorizing`
 
 | column name  | data type  | details  |
 |---|:---:|---|
 | `id`  |  integer | not null, primary key  |
-| `tag_id`  |  integer | not null, indexed  |
+| `category_id`  |  integer | not null, indexed  |
 | `business_id`  | text  |  not, null, indexed |
-* `tag_id` references `tags`
+* `category_id` references `categories`
 * `business_id` references `businesses`
-* index on `[:tag_id, business_id], unique: true`
-* index on `tag_id`
+* index on `[:category_id, business_id], unique: true`
+* index on `category_id`
 * index on `business_id`
