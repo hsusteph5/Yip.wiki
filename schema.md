@@ -67,7 +67,7 @@
 |---|:---:|---|
 | `id`  |  integer | not null, primary key  |
 | `category_id`  |  integer | not null, indexed  |
-| `business_id`  | text  |  not, null, indexed |
+| `business_id`  | integer  |  not, null, indexed |
 * `category_id` references `categories`
 * `business_id` references `businesses`
 * index on `[:category_id, business_id], unique: true`
